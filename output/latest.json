@@ -1,19 +1,19 @@
 {
   "scan": "SSS Study 20% Breadth",
-  "as_of": "2026-12-11",
-  "generated_at": "2026-12-13T00:54:15.350507+00:00",
+  "as_of": "2026-12-15",
+  "generated_at": "2026-12-16T04:07:55.978859+00:00",
   "benchmarks": {
     "SPY": {
-      "open": 702.84,
-      "high": 711.43,
-      "low": 701.79,
-      "close": 705.29
+      "open": 701.15,
+      "high": 701.89,
+      "low": 688.45,
+      "close": 688.57
     },
     "QQQ": {
-      "open": 633.64,
-      "high": 645.28,
-      "low": 631.67,
-      "close": 640.57
+      "open": 637.32,
+      "high": 639.23,
+      "low": 626.34,
+      "close": 626.53
     }
   },
   "criteria": {
@@ -26,416 +26,432 @@
     "min_price": 5.0
   },
   "breadth": {
-    "up_count": 21,
-    "down_count": 29,
-    "net": -8,
-    "up_share": 0.42,
-    "up_down_ratio": 0.72
+    "up_count": 27,
+    "down_count": 25,
+    "net": 2,
+    "up_share": 0.5192,
+    "up_down_ratio": 1.08
   },
-  "up_count": 21,
-  "down_count": 29,
+  "up_count": 27,
+  "down_count": 25,
   "up": [
     {
-      "ticker": "JLHL",
-      "close": 8.75,
-      "close_5d_ago": 4.23,
-      "pct_change_5d": 107.0,
-      "volume": 146216,
-      "min_vol_3d": 146216
+      "ticker": "MBX",
+      "close": 82.84,
+      "close_5d_ago": 48.99,
+      "pct_change_5d": 69.1,
+      "volume": 1451022,
+      "min_vol_3d": 896734
     },
     {
-      "ticker": "SPWR",
-      "close": 6.5,
-      "close_5d_ago": 3.6,
-      "pct_change_5d": 80.56,
-      "volume": 1500542,
-      "min_vol_3d": 1170174
+      "ticker": "PSQL",
+      "close": 6.52,
+      "close_5d_ago": 4.28,
+      "pct_change_5d": 52.34,
+      "volume": 3335367,
+      "min_vol_3d": 811775
     },
     {
-      "ticker": "MOD",
-      "close": 253,
-      "close_5d_ago": 142.59,
-      "pct_change_5d": 77.43,
-      "volume": 5966330,
-      "min_vol_3d": 5966330
-    },
-    {
-      "ticker": "NCT",
-      "close": 7.08,
-      "close_5d_ago": 4.65,
-      "pct_change_5d": 52.26,
-      "volume": 276265,
-      "min_vol_3d": 192271
-    },
-    {
-      "ticker": "FRHC",
-      "close": 184.26,
-      "close_5d_ago": 131.01,
-      "pct_change_5d": 40.65,
-      "volume": 320315,
-      "min_vol_3d": 314120
-    },
-    {
-      "ticker": "NUS",
-      "close": 5.28,
-      "close_5d_ago": 3.83,
-      "pct_change_5d": 37.86,
-      "volume": 3046536,
-      "min_vol_3d": 3046536
-    },
-    {
-      "ticker": "VNDA",
-      "close": 5.82,
-      "close_5d_ago": 4.36,
-      "pct_change_5d": 33.49,
-      "volume": 7855042,
-      "min_vol_3d": 1949409
-    },
-    {
-      "ticker": "BIOA",
-      "close": 7.29,
-      "close_5d_ago": 5.48,
-      "pct_change_5d": 33.03,
-      "volume": 2391004,
-      "min_vol_3d": 530964
-    },
-    {
-      "ticker": "CHWY",
-      "close": 26.72,
-      "close_5d_ago": 20.21,
-      "pct_change_5d": 32.21,
-      "volume": 22995770,
-      "min_vol_3d": 18027720
-    },
-    {
-      "ticker": "FISN",
-      "close": 5.1,
-      "close_5d_ago": 3.86,
-      "pct_change_5d": 32.12,
-      "volume": 5747232,
-      "min_vol_3d": 659646
+      "ticker": "BYND",
+      "close": 10.69,
+      "close_5d_ago": 7.1,
+      "pct_change_5d": 50.56,
+      "volume": 5184872,
+      "min_vol_3d": 1568024
     },
     {
       "ticker": "FEIM",
-      "close": 80.32,
-      "close_5d_ago": 61.44,
-      "pct_change_5d": 30.73,
-      "volume": 376083,
-      "min_vol_3d": 362846
+      "close": 85.61,
+      "close_5d_ago": 57.59,
+      "pct_change_5d": 48.65,
+      "volume": 198515,
+      "min_vol_3d": 198515
     },
     {
-      "ticker": "AVAV",
-      "close": 135.82,
-      "close_5d_ago": 104.06,
-      "pct_change_5d": 30.52,
-      "volume": 1923811,
-      "min_vol_3d": 1923811
+      "ticker": "NUS",
+      "close": 5.2,
+      "close_5d_ago": 3.61,
+      "pct_change_5d": 44.04,
+      "volume": 1515894,
+      "min_vol_3d": 1515894
     },
     {
-      "ticker": "MBX",
-      "close": 78.91,
-      "close_5d_ago": 60.67,
-      "pct_change_5d": 30.06,
-      "volume": 3069375,
-      "min_vol_3d": 2506180
+      "ticker": "IQMX",
+      "close": 12.3,
+      "close_5d_ago": 8.72,
+      "pct_change_5d": 41.06,
+      "volume": 1963235,
+      "min_vol_3d": 967370
     },
     {
-      "ticker": "USNA",
-      "close": 17.62,
-      "close_5d_ago": 13.7,
-      "pct_change_5d": 28.61,
-      "volume": 401548,
-      "min_vol_3d": 401548
+      "ticker": "SUJA",
+      "close": 7.4,
+      "close_5d_ago": 5.32,
+      "pct_change_5d": 39.1,
+      "volume": 136680,
+      "min_vol_3d": 136680
     },
     {
-      "ticker": "BNAI",
-      "close": 15.88,
-      "close_5d_ago": 12.46,
-      "pct_change_5d": 27.45,
-      "volume": 1997234,
-      "min_vol_3d": 1425824
+      "ticker": "INDP",
+      "close": 5.16,
+      "close_5d_ago": 3.75,
+      "pct_change_5d": 37.6,
+      "volume": 734608,
+      "min_vol_3d": 734608
+    },
+    {
+      "ticker": "OPI",
+      "close": 16.12,
+      "close_5d_ago": 12.15,
+      "pct_change_5d": 32.67,
+      "volume": 392445,
+      "min_vol_3d": 392445
+    },
+    {
+      "ticker": "VNDA",
+      "close": 5.27,
+      "close_5d_ago": 4.02,
+      "pct_change_5d": 31.09,
+      "volume": 3595652,
+      "min_vol_3d": 3595652
+    },
+    {
+      "ticker": "VKTX",
+      "close": 40.13,
+      "close_5d_ago": 30.91,
+      "pct_change_5d": 29.83,
+      "volume": 4551297,
+      "min_vol_3d": 4551297
     },
     {
       "ticker": "BBNX",
-      "close": 20.72,
-      "close_5d_ago": 16.57,
-      "pct_change_5d": 25.05,
-      "volume": 2783303,
-      "min_vol_3d": 1038966
+      "close": 24.18,
+      "close_5d_ago": 18.77,
+      "pct_change_5d": 28.79,
+      "volume": 2293926,
+      "min_vol_3d": 2293926
+    },
+    {
+      "ticker": "IRD",
+      "close": 6.21,
+      "close_5d_ago": 4.83,
+      "pct_change_5d": 28.57,
+      "volume": 4756303,
+      "min_vol_3d": 1879862
+    },
+    {
+      "ticker": "RLAY",
+      "close": 22.81,
+      "close_5d_ago": 17.84,
+      "pct_change_5d": 27.89,
+      "volume": 13259203,
+      "min_vol_3d": 4476996
+    },
+    {
+      "ticker": "BIOA",
+      "close": 6.44,
+      "close_5d_ago": 5.05,
+      "pct_change_5d": 27.52,
+      "volume": 827712,
+      "min_vol_3d": 827712
+    },
+    {
+      "ticker": "QFIN",
+      "close": 6.74,
+      "close_5d_ago": 5.3,
+      "pct_change_5d": 27.17,
+      "volume": 5766010,
+      "min_vol_3d": 4707597
+    },
+    {
+      "ticker": "CHWY",
+      "close": 26.1,
+      "close_5d_ago": 20.57,
+      "pct_change_5d": 26.88,
+      "volume": 10840977,
+      "min_vol_3d": 10840977
+    },
+    {
+      "ticker": "BNAI",
+      "close": 15.34,
+      "close_5d_ago": 12.34,
+      "pct_change_5d": 24.31,
+      "volume": 904433,
+      "min_vol_3d": 904433
     },
     {
       "ticker": "BNED",
-      "close": 15.85,
-      "close_5d_ago": 12.8,
-      "pct_change_5d": 23.83,
-      "volume": 831925,
-      "min_vol_3d": 684651
+      "close": 16.81,
+      "close_5d_ago": 13.53,
+      "pct_change_5d": 24.24,
+      "volume": 597914,
+      "min_vol_3d": 405060
     },
     {
-      "ticker": "CRTO",
-      "close": 24.59,
-      "close_5d_ago": 19.89,
-      "pct_change_5d": 23.63,
-      "volume": 1766260,
-      "min_vol_3d": 1320857
+      "ticker": "MOD",
+      "close": 253.2,
+      "close_5d_ago": 204.57,
+      "pct_change_5d": 23.77,
+      "volume": 3093329,
+      "min_vol_3d": 3093329
     },
     {
-      "ticker": "SENS",
-      "close": 10.83,
-      "close_5d_ago": 8.85,
-      "pct_change_5d": 22.37,
-      "volume": 2057743,
-      "min_vol_3d": 658354
+      "ticker": "DMRA",
+      "close": 32.39,
+      "close_5d_ago": 26.28,
+      "pct_change_5d": 23.25,
+      "volume": 931640,
+      "min_vol_3d": 405086
+    },
+    {
+      "ticker": "OSS",
+      "close": 5.98,
+      "close_5d_ago": 4.86,
+      "pct_change_5d": 23.05,
+      "volume": 1676616,
+      "min_vol_3d": 1676616
+    },
+    {
+      "ticker": "FRNM",
+      "close": 10.49,
+      "close_5d_ago": 8.58,
+      "pct_change_5d": 22.26,
+      "volume": 1030725,
+      "min_vol_3d": 832735
+    },
+    {
+      "ticker": "DNTH",
+      "close": 99.06,
+      "close_5d_ago": 81.09,
+      "pct_change_5d": 22.16,
+      "volume": 1396621,
+      "min_vol_3d": 878096
+    },
+    {
+      "ticker": "MAAS",
+      "close": 17.32,
+      "close_5d_ago": 14.21,
+      "pct_change_5d": 21.89,
+      "volume": 121911,
+      "min_vol_3d": 121911
+    },
+    {
+      "ticker": "AVAV",
+      "close": 127.53,
+      "close_5d_ago": 104.64,
+      "pct_change_5d": 21.88,
+      "volume": 1336746,
+      "min_vol_3d": 1336746
     },
     {
       "ticker": "AGLT",
-      "close": 10.41,
-      "close_5d_ago": 8.54,
-      "pct_change_5d": 21.96,
-      "volume": 5005312,
-      "min_vol_3d": 2858471
-    },
-    {
-      "ticker": "BLSH",
-      "close": 21.15,
-      "close_5d_ago": 17.5,
-      "pct_change_5d": 20.86,
-      "volume": 1579810,
-      "min_vol_3d": 1579810
+      "close": 10.72,
+      "close_5d_ago": 8.85,
+      "pct_change_5d": 21.13,
+      "volume": 5480948,
+      "min_vol_3d": 5005312
     }
   ],
   "down": [
     {
+      "ticker": "AGXI",
+      "close": 12.14,
+      "close_5d_ago": 75,
+      "pct_change_5d": -83.81,
+      "volume": 343444,
+      "min_vol_3d": 177796
+    },
+    {
       "ticker": "LOVE",
-      "close": 6.35,
-      "close_5d_ago": 12.41,
-      "pct_change_5d": -48.83,
-      "volume": 3729855,
-      "min_vol_3d": 459596
-    },
-    {
-      "ticker": "CYPH",
-      "close": 10.03,
-      "close_5d_ago": 19.4,
-      "pct_change_5d": -48.3,
-      "volume": 2557381,
-      "min_vol_3d": 1018656
-    },
-    {
-      "ticker": "MEI",
-      "close": 5.46,
-      "close_5d_ago": 10.14,
-      "pct_change_5d": -46.15,
-      "volume": 7245122,
-      "min_vol_3d": 819440
+      "close": 5.61,
+      "close_5d_ago": 12.01,
+      "pct_change_5d": -53.29,
+      "volume": 1100210,
+      "min_vol_3d": 1100210
     },
     {
       "ticker": "JILL",
-      "close": 11.32,
-      "close_5d_ago": 18.71,
-      "pct_change_5d": -39.5,
-      "volume": 552084,
-      "min_vol_3d": 552084
+      "close": 9.72,
+      "close_5d_ago": 17.99,
+      "pct_change_5d": -45.97,
+      "volume": 459398,
+      "min_vol_3d": 459398
     },
     {
-      "ticker": "BHF",
-      "close": 26.84,
-      "close_5d_ago": 43.78,
-      "pct_change_5d": -38.7,
-      "volume": 6385194,
-      "min_vol_3d": 2161088
+      "ticker": "MEI",
+      "close": 5.68,
+      "close_5d_ago": 10.07,
+      "pct_change_5d": -43.59,
+      "volume": 1079942,
+      "min_vol_3d": 1079942
     },
     {
-      "ticker": "COGT",
-      "close": 24.9,
-      "close_5d_ago": 39.99,
-      "pct_change_5d": -37.73,
-      "volume": 4745347,
-      "min_vol_3d": 3349550
-    },
-    {
-      "ticker": "BKV",
-      "close": 11.39,
-      "close_5d_ago": 17.81,
-      "pct_change_5d": -36.05,
-      "volume": 3699161,
-      "min_vol_3d": 3031291
+      "ticker": "JOUT",
+      "close": 25.78,
+      "close_5d_ago": 43.89,
+      "pct_change_5d": -41.26,
+      "volume": 312880,
+      "min_vol_3d": 227024
     },
     {
       "ticker": "RH",
-      "close": 64.46,
-      "close_5d_ago": 97.87,
-      "pct_change_5d": -34.14,
-      "volume": 7643505,
-      "min_vol_3d": 1239200
+      "close": 56.38,
+      "close_5d_ago": 89.25,
+      "pct_change_5d": -36.83,
+      "volume": 4323414,
+      "min_vol_3d": 4323414
     },
     {
-      "ticker": "ARQQ",
-      "close": 16.23,
-      "close_5d_ago": 23.92,
-      "pct_change_5d": -32.15,
-      "volume": 612345,
-      "min_vol_3d": 612345
+      "ticker": "CYPH",
+      "close": 9.13,
+      "close_5d_ago": 13.9,
+      "pct_change_5d": -34.32,
+      "volume": 1027810,
+      "min_vol_3d": 1027810
     },
     {
-      "ticker": "SCTX",
-      "close": 11.18,
-      "close_5d_ago": 16.08,
-      "pct_change_5d": -30.47,
-      "volume": 265664,
-      "min_vol_3d": 226527
+      "ticker": "ABSI",
+      "close": 6.86,
+      "close_5d_ago": 10.16,
+      "pct_change_5d": -32.53,
+      "volume": 88115899,
+      "min_vol_3d": 3532283
     },
     {
-      "ticker": "BLSM",
-      "close": 10.08,
-      "close_5d_ago": 14.38,
-      "pct_change_5d": -29.9,
-      "volume": 1649985,
-      "min_vol_3d": 217851
-    },
-    {
-      "ticker": "CHRN",
-      "close": 8.91,
-      "close_5d_ago": 12.39,
-      "pct_change_5d": -28.09,
-      "volume": 216018,
-      "min_vol_3d": 216018
-    },
-    {
-      "ticker": "DAKT",
-      "close": 14,
-      "close_5d_ago": 19.06,
-      "pct_change_5d": -26.55,
-      "volume": 1759481,
-      "min_vol_3d": 808180
-    },
-    {
-      "ticker": "APLD",
-      "close": 10.66,
-      "close_5d_ago": 14.49,
-      "pct_change_5d": -26.4,
-      "volume": 31428965,
-      "min_vol_3d": 30675641
-    },
-    {
-      "ticker": "ODTX",
-      "close": 16.56,
-      "close_5d_ago": 22.47,
-      "pct_change_5d": -26.3,
-      "volume": 704944,
-      "min_vol_3d": 135736
-    },
-    {
-      "ticker": "PLAB",
-      "close": 19.63,
-      "close_5d_ago": 26.33,
-      "pct_change_5d": -25.45,
-      "volume": 2736047,
-      "min_vol_3d": 2736047
-    },
-    {
-      "ticker": "STRO",
-      "close": 8.6,
-      "close_5d_ago": 11.44,
-      "pct_change_5d": -24.83,
-      "volume": 371750,
-      "min_vol_3d": 231326
-    },
-    {
-      "ticker": "MAMA",
-      "close": 8.56,
-      "close_5d_ago": 11.37,
-      "pct_change_5d": -24.71,
-      "volume": 1282701,
-      "min_vol_3d": 1282701
+      "ticker": "SLS",
+      "close": 11.38,
+      "close_5d_ago": 16.7,
+      "pct_change_5d": -31.86,
+      "volume": 21258946,
+      "min_vol_3d": 9350131
     },
     {
       "ticker": "BIRK",
-      "close": 25.23,
-      "close_5d_ago": 33.28,
-      "pct_change_5d": -24.19,
-      "volume": 8356709,
-      "min_vol_3d": 4023015
+      "close": 23.85,
+      "close_5d_ago": 32.14,
+      "pct_change_5d": -25.79,
+      "volume": 4445557,
+      "min_vol_3d": 4445557
     },
     {
-      "ticker": "ALMR",
-      "close": 24.59,
-      "close_5d_ago": 32.26,
-      "pct_change_5d": -23.78,
-      "volume": 4853442,
-      "min_vol_3d": 478458
+      "ticker": "MAMA",
+      "close": 8.89,
+      "close_5d_ago": 11.88,
+      "pct_change_5d": -25.17,
+      "volume": 772211,
+      "min_vol_3d": 662876
     },
     {
-      "ticker": "RNAC",
-      "close": 5.55,
-      "close_5d_ago": 7.28,
-      "pct_change_5d": -23.76,
-      "volume": 330085,
-      "min_vol_3d": 149091
+      "ticker": "DFH",
+      "close": 7.13,
+      "close_5d_ago": 9.45,
+      "pct_change_5d": -24.55,
+      "volume": 1578978,
+      "min_vol_3d": 841258
     },
     {
-      "ticker": "FTH",
-      "close": 7.11,
-      "close_5d_ago": 9.32,
-      "pct_change_5d": -23.71,
-      "volume": 3247027,
-      "min_vol_3d": 334417
+      "ticker": "PLAB",
+      "close": 19.13,
+      "close_5d_ago": 25.3,
+      "pct_change_5d": -24.39,
+      "volume": 2260492,
+      "min_vol_3d": 1915038
     },
     {
-      "ticker": "LTGO",
-      "close": 11.74,
-      "close_5d_ago": 15.16,
-      "pct_change_5d": -22.56,
-      "volume": 3096041,
-      "min_vol_3d": 425663
+      "ticker": "KVYO",
+      "close": 18.1,
+      "close_5d_ago": 23.8,
+      "pct_change_5d": -23.95,
+      "volume": 9516928,
+      "min_vol_3d": 8720420
     },
     {
-      "ticker": "FCEL",
-      "close": 7.99,
-      "close_5d_ago": 10.29,
-      "pct_change_5d": -22.35,
-      "volume": 8798152,
-      "min_vol_3d": 4036344
+      "ticker": "BHF",
+      "close": 28.72,
+      "close_5d_ago": 37.11,
+      "pct_change_5d": -22.61,
+      "volume": 1898583,
+      "min_vol_3d": 1898583
     },
     {
-      "ticker": "GRRR",
-      "close": 5.38,
-      "close_5d_ago": 6.85,
-      "pct_change_5d": -21.46,
-      "volume": 1174807,
-      "min_vol_3d": 1174807
+      "ticker": "XPRO",
+      "close": 9.73,
+      "close_5d_ago": 12.55,
+      "pct_change_5d": -22.47,
+      "volume": 3121829,
+      "min_vol_3d": 1226258
     },
     {
-      "ticker": "GENB",
-      "close": 10.43,
-      "close_5d_ago": 13.25,
-      "pct_change_5d": -21.28,
-      "volume": 5011029,
-      "min_vol_3d": 438481
+      "ticker": "IMNM",
+      "close": 13.82,
+      "close_5d_ago": 17.8,
+      "pct_change_5d": -22.36,
+      "volume": 2103911,
+      "min_vol_3d": 2103911
     },
     {
-      "ticker": "CYTK",
-      "close": 49.64,
-      "close_5d_ago": 62.73,
-      "pct_change_5d": -20.87,
-      "volume": 3248306,
-      "min_vol_3d": 1658401
+      "ticker": "GRAL",
+      "close": 87,
+      "close_5d_ago": 111.44,
+      "pct_change_5d": -21.93,
+      "volume": 3384576,
+      "min_vol_3d": 472355
     },
     {
-      "ticker": "VNCE",
-      "close": 7.98,
-      "close_5d_ago": 10.03,
-      "pct_change_5d": -20.44,
-      "volume": 408111,
-      "min_vol_3d": 194187
+      "ticker": "FUN",
+      "close": 8.6,
+      "close_5d_ago": 10.93,
+      "pct_change_5d": -21.32,
+      "volume": 3256649,
+      "min_vol_3d": 1596353
     },
     {
-      "ticker": "TTI",
-      "close": 5.04,
-      "close_5d_ago": 6.32,
-      "pct_change_5d": -20.25,
-      "volume": 3399774,
-      "min_vol_3d": 1809859
+      "ticker": "WGS",
+      "close": 49.53,
+      "close_5d_ago": 62.7,
+      "pct_change_5d": -21.0,
+      "volume": 599486,
+      "min_vol_3d": 599486
+    },
+    {
+      "ticker": "WNC",
+      "close": 9.52,
+      "close_5d_ago": 12.04,
+      "pct_change_5d": -20.93,
+      "volume": 1089533,
+      "min_vol_3d": 599459
+    },
+    {
+      "ticker": "TTRX",
+      "close": 5.56,
+      "close_5d_ago": 7,
+      "pct_change_5d": -20.57,
+      "volume": 138235,
+      "min_vol_3d": 138235
+    },
+    {
+      "ticker": "YEXT",
+      "close": 6.99,
+      "close_5d_ago": 8.8,
+      "pct_change_5d": -20.57,
+      "volume": 681048,
+      "min_vol_3d": 665433
+    },
+    {
+      "ticker": "NSP",
+      "close": 40.85,
+      "close_5d_ago": 51.34,
+      "pct_change_5d": -20.43,
+      "volume": 619875,
+      "min_vol_3d": 533555
+    },
+    {
+      "ticker": "CAPL",
+      "close": 16.03,
+      "close_5d_ago": 20.07,
+      "pct_change_5d": -20.13,
+      "volume": 120490,
+      "min_vol_3d": 120490
     }
   ]
 }
